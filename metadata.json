@@ -1,0 +1,6 @@
+{
+  "name": "Compendio de Materiales UNCP",
+  "description": "Plataforma educativa con fichas técnicas, comparador avanzado, diagramas de Ashby y simulador mecánico de tracción para la Facultad de Ingeniería Metalúrgica y de Materiales de la UNCP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
